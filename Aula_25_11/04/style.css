@@ -2,22 +2,18 @@
     --alturaPadrao: 50px;
 }
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
 body {
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     gap: 15px;
+    margin: 0;
     height: 100vh;
 }
 
 #mensagem {
+    margin: 0;
     font-size: 22px;
     color: #3498db;
 }
@@ -33,7 +29,7 @@ body {
 
 .casa {
     width: var(--alturaPadrao);
-    height: 50px;
+    height: var(--alturaPadrao);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -74,17 +70,17 @@ body {
 
 #area-capturadas {
     width: 406px;
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
     gap: 10px;
 }
 
 .caixa-time {
-    width: 50%;
-    min-height: 45px;
+    height: 80px;
     border: 2px solid #000;
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 5px;
+    display: grid;
+    grid-template-columns: repeat(6, 30px);
+    gap: 2px;
     padding: 5px;
+    box-sizing: border-box;
 }
